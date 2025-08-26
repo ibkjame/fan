@@ -1,0 +1,7 @@
+{
+  "name": "เพื่อนใจ (PuenJai) - Your AI Companion",
+  "description": "An AI conversational companion designed to be a friendly, empathetic, and non-judgmental friend for users who feel lonely or need a safe space to express their thoughts and feelings.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
